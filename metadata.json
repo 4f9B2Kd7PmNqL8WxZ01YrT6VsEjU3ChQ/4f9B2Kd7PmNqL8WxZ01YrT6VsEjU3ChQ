@@ -1,0 +1,5 @@
+{
+  "name": "Kema",
+  "description": "An AI-powered recipe generator with a rustic aesthetic. Generates unique recipes and images based on your ingredients, featuring text-to-speech, history management, and customizable themes.",
+  "requestFramePermissions": []
+}
